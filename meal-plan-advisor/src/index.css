@@ -1,0 +1,19 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-ivory text-neutral-800 font-sans; }
+h1,h2 { @apply font-serif text-forest; }
+@layer components {
+  .card { @apply bg-white rounded-lg shadow-sm border border-neutral-200/70 p-4; }
+  .btn { @apply px-3 py-1.5 rounded-md text-sm font-semibold bg-forest text-white hover:bg-forest-dark focus:outline-none focus:ring-2 focus:ring-sage disabled:opacity-40 disabled:cursor-not-allowed; }
+  .btn2 { @apply px-3 py-1.5 rounded-md text-sm font-semibold border border-sage text-forest bg-white hover:bg-sage-light focus:outline-none focus:ring-2 focus:ring-sage; }
+  .inp { @apply border border-neutral-300 rounded-md px-2 py-1 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sage w-full; }
+  .tag { @apply inline-block text-xs font-semibold rounded px-1.5 py-0.5; }
+}
+
+@media print {
+  body { background: #fff !important; color: #111 !important; }
+  nav, button, input, select, .no-print { display: none !important; }
+  main { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+  .card { box-shadow: none !important; break-inside: avoid; border: 1px solid #ddd !important; }
+  .min-h-screen { min-height: 0 !important; }
+}
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #86a98e; outline-offset: 2px; }
